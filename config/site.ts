@@ -1,9 +1,9 @@
 export type SiteConfig = typeof siteConfig
 
 export const siteConfig = {
-  name: "Next.js",
+  name: "Codemod",
   description:
-    "Beautifully designed components built with Radix UI and Tailwind CSS.",
+    "AI-powered development environment for building, editing, and deploying applications.",
   mainNav: [
     {
       title: "Home",
@@ -11,8 +11,8 @@ export const siteConfig = {
     },
   ],
   links: {
-    twitter: "https://twitter.com/shadcn",
-    github: "https://github.com/shadcn/ui",
-    docs: "https://ui.shadcn.com",
+    twitter: "https://twitter.com/codemod",
+    github: "https://github.com/codemod",
+    docs: "https://docs.codemod.com",
   },
 }
